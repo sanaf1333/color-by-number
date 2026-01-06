@@ -24,9 +24,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className="antialiased min-h-dvh bg-white dark:bg-black text-black dark:text-white">
+        <div className="aurora-bg" id="aurora-slot" />
         {children}
       </body>
     </html>
